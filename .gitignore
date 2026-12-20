@@ -300,3 +300,4 @@ audio_analysis/recordings/
 *.ogg
 *.flac
 *.aac
+data/databases/*.db
